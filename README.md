@@ -1,0 +1,1 @@
+# giraestoque-veiculos.lovable
